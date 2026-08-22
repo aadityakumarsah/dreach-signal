@@ -1,0 +1,14 @@
+/Users/aadityasah/Desktop/dreach_project/target/release/deps/serde-e75393e90d1cf641.d: /Users/aadityasah/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/lib.rs /Users/aadityasah/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/integer128.rs /Users/aadityasah/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/mod.rs /Users/aadityasah/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/de.rs /Users/aadityasah/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/ser.rs /Users/aadityasah/Desktop/dreach_project/target/release/build/serde-27ec540374108a89/out/private.rs
+
+/Users/aadityasah/Desktop/dreach_project/target/release/deps/libserde-e75393e90d1cf641.rlib: /Users/aadityasah/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/lib.rs /Users/aadityasah/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/integer128.rs /Users/aadityasah/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/mod.rs /Users/aadityasah/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/de.rs /Users/aadityasah/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/ser.rs /Users/aadityasah/Desktop/dreach_project/target/release/build/serde-27ec540374108a89/out/private.rs
+
+/Users/aadityasah/Desktop/dreach_project/target/release/deps/libserde-e75393e90d1cf641.rmeta: /Users/aadityasah/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/lib.rs /Users/aadityasah/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/integer128.rs /Users/aadityasah/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/mod.rs /Users/aadityasah/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/de.rs /Users/aadityasah/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/ser.rs /Users/aadityasah/Desktop/dreach_project/target/release/build/serde-27ec540374108a89/out/private.rs
+
+/Users/aadityasah/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/lib.rs:
+/Users/aadityasah/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/integer128.rs:
+/Users/aadityasah/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/mod.rs:
+/Users/aadityasah/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/de.rs:
+/Users/aadityasah/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/ser.rs:
+/Users/aadityasah/Desktop/dreach_project/target/release/build/serde-27ec540374108a89/out/private.rs:
+
+# env-dep:OUT_DIR=/Users/aadityasah/Desktop/dreach_project/target/release/build/serde-27ec540374108a89/out
