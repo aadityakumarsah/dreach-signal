@@ -1,0 +1,1 @@
+Built Rust CLI "Dreach Signal Watcher" in 10 parts — fetches Hacker News, filters titles by keyword, uses Tokio/select!/mpsc/backoff. Pure std+Tokio, no heavy frameworks. Hiring? #Rust #Async #Dreach https://github.com/aadityakumarsah/dreach-signal
